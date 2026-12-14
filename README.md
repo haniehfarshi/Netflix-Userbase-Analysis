@@ -17,11 +17,24 @@ I used the Netflix Userbase dataset from Kaggle. Its 10 fields cover user ID, su
 3. Counted records by country and plan with pivot tables. Compared country totals with a separate gender breakdown.
 4. Calculated the time between joining and the last recorded payment, then compared estimated revenue by country and device.
 
+## Where are the users in this sample?
+
+![User counts by country. The United States and Spain each have 451 records, followed by Canada with 317.](images/users-by-country.webp)
+
+The US and Spain together account for 902 of 2,500 records (36.1%). The seven smallest country samples each contain 183 records.
+
+<details>
+<summary>View the geographic distribution</summary>
+
+![Map highlighting the ten countries represented in the sample.](images/country-map.webp)
+
+</details>
+
 ## Subscription mix
 
-![Plan shares within each country, ordered by Premium share](plan-mix.png)
+![Subscription counts by country, with Premium leading in Spain and Basic leading in the United States.](images/subscriptions-by-country.webp)
 
-The chart uses the country totals from the notebook. Each bar represents 100% of that country's sample. Labels are rounded and omitted for shares below 10%.
+Each bar counts records for one plan in one country. For countries with different sample sizes, divide the plan count by the country total to compare shares.
 
 | Plan | Records | Share of sample |
 |---|---:|---:|
@@ -33,6 +46,23 @@ The chart uses the country totals from the notebook. Each bar represents 100% of
 **Count and share answer different questions.** Spain had the most Premium records (212), while France had the highest Premium share (147 of 183, or 80.3%). The US and Spain had identical sample sizes, yet Spain had 67 more Premium records.
 
 **Check unusual concentrations.** In the UK sample, 180 of 183 records were Standard. In Italy, 176 of 183 were Basic. Before attributing those patterns to customer preferences, check how the sample was constructed and which plans were available.
+
+## Demographics and devices
+
+![Records by device and gender. Smart TV counts are equal across both groups.](images/gender-by-device.webp)
+
+The two gender groups have similar counts across all four device types. These counts describe the devices listed on accounts. They cannot tell us how long people watched on each device.
+
+<details>
+<summary>View age distribution and gender by country</summary>
+
+![Age counts span 26 to 51, with very few records at age 26.](images/age-counts.webp)
+
+The narrow age range limits what this sample can tell us about younger and older viewers.
+
+![Male and female counts are close within each of the ten country samples.](images/gender-by-country.webp)
+
+</details>
 
 ## Revenue and customer duration
 
@@ -48,7 +78,7 @@ The field named `Life_Time_Value` multiplies that duration by monthly revenue. T
 
 ## Data and scope
 
-The chart and summary CSV come from the original notebook’s saved pivot tables. They describe this sample only. The published notebook has its saved outputs cleared. Individual records are excluded.
+All six visuals come from my original notebook analysis. The summary CSV comes from the country and plan pivot table. They describe this sample only. The published notebook has its saved outputs cleared. Individual records are excluded.
 
 ## How to run
 
