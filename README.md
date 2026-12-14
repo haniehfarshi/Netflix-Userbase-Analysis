@@ -2,7 +2,7 @@
 
 Spain and the United States each account for **451 records** in this sample, yet their subscription choices differ. Premium represents **47.0%** of the Spanish sample and **32.2%** of the US sample. Comparing plan shares reveals a difference that subscriber counts alone would miss.
 
-[Download the country breakdown](country-plans.csv) · [Get the dataset on Kaggle](https://www.kaggle.com/datasets/riturajsingh99/netflix-userbase)
+[View the Python notebook](netflix-analysis.ipynb) · [Download the country breakdown](country-plans.csv) · [Get the dataset on Kaggle](https://www.kaggle.com/datasets/riturajsingh99/netflix-userbase)
 
 ## Business problem
 
@@ -48,4 +48,17 @@ The field named `Life_Time_Value` multiplies that duration by monthly revenue. T
 
 ## Data and scope
 
-The chart and summary CSV come from the original notebook’s saved pivot tables. They describe this sample only. The notebook and individual records are excluded from this public summary.
+The chart and summary CSV come from the original notebook’s saved pivot tables. They describe this sample only. The published notebook has its saved outputs cleared. Individual records are excluded.
+
+## How to run
+
+1. Download [Netflix Userbase from Kaggle](https://www.kaggle.com/datasets/riturajsingh99/netflix-userbase) and extract the CSV.
+2. Place it at `data/Netflix Userbase.csv` inside the repository.
+3. From the repository root, install the dependencies and launch Jupyter.
+
+```bash
+python -m pip install pandas matplotlib seaborn plotly jupyter
+jupyter notebook netflix-analysis.ipynb
+```
+
+Run the cells in order to regenerate the tables, charts and interactive map.
